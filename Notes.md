@@ -1,0 +1,13 @@
+Prototype for OK LAB Karlsruhe
+
+# M5StickV
+[Docs](https://docs.m5stack.com/en/core/m5stickv), [50€](https://shop.m5stack.com/products/stickv)
+Modell mit Display
+
+# M5Stack UnitV2
+[Docs](https://docs.m5stack.com/en/unit/unitv2) , [75€](https://shop.m5stack.com/products/unitv2-ai-camera-gc2145)
+Modell mit Linux
+- Integrierter Webserver läuft über: http://unitv2.py/
+- [Nanodet](https://github.com/RangiLyu/nanodet): ``pip install pillow==9.0.0`` oder 8.0.0.
+- https://pytorch.org/get-started/previous-versions/
+- evtl Alternative: https://github.com/dog-qiuqiu/Yolo-Fastest

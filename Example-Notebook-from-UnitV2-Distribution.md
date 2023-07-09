@@ -1,4 +1,4 @@
-# Hi, Welcome to M5Stack UnitV2!
+# Example notebook. OPen http://unitv2.py and switch to notebook mode, then reload page
 
 ## This introduction will help you go through all the basic function of the M5 UnitV2.
 ### We will have more documents and examples in this notebooks in the following software updates!

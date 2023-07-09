@@ -13,3 +13,5 @@ Modell mit Linux
 - evtl Alternative: https://github.com/dog-qiuqiu/Yolo-Fastest
 - [Framework docs](https://github.com/m5stack/UnitV2Framework)
   - [Example Notebook](https://docs.m5stack.com/en/quick_start/unitv2/jupyter_notebook)
+  - [OpenCV Docs](https://github.com/JimmyHHua/opencv_tutorials)
+

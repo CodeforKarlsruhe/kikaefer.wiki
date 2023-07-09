@@ -11,3 +11,5 @@ Modell mit Linux
 - [Nanodet](https://github.com/RangiLyu/nanodet): ``pip install pillow==9.0.0`` oder 8.0.0.
 - https://pytorch.org/get-started/previous-versions/
 - evtl Alternative: https://github.com/dog-qiuqiu/Yolo-Fastest
+- [Framework docs](https://github.com/m5stack/UnitV2Framework)
+  - [Example Notebook](https://docs.m5stack.com/en/quick_start/unitv2/jupyter_notebook)

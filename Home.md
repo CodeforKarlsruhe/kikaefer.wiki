@@ -14,4 +14,6 @@ Modell mit Linux
 - [Framework docs](https://github.com/m5stack/UnitV2Framework)
   - [Example Notebook](https://docs.m5stack.com/en/quick_start/unitv2/jupyter_notebook)
   - [OpenCV Docs](https://github.com/JimmyHHua/opencv_tutorials)
+- [NCNN](https://github.com/Tencent/ncnn/wiki)
+  - [Cross Compile](https://github.com/Tencent/ncnn/wiki/how-to-build#build-for-arm-cortex-a-family-with-cross-compiling)
 

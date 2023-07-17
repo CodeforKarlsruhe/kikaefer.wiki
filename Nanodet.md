@@ -8,4 +8,6 @@ Should work, can use plain Python if using cv2.imshow instead of Jupyter functio
 
 
 # UnitV2 test
-## 
+## Setup
+Notebook homedir is: /home/notebook
+

@@ -163,6 +163,17 @@ srnet.param
 yolo-fastest.bin
 yolo-fastest.param
 unitv2# 
+unitv2# ls -R uploads/models/
+uploads/models/:
+nanodet_80class  yolo_20class
+
+uploads/models/nanodet_80class:
+model.json       nanodet_m.bin    nanodet_m.param
+
+uploads/models/yolo_20class:
+model.json          yolo-fastest.bin    yolo-fastest.param
+unitv2# 
+
 ```
 
 

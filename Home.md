@@ -212,6 +212,17 @@ unitv2#
 
 ```
 
+#### Problems
+ - Nanodet:  Torch does not run on 32 bit arm
+ - Darknet Yolov3: Built-in opencv is not compiled with dnn support
+   - Cannot replace default opencv with opencv-contrib due to insufficient memory
+   - Cross-compile the package https://files.pythonhosted.org/packages/32/19/34e2e5a02c3f0db06e31f2382da935a1041f89b192e593f53ddfef67ecb0/opencv-contrib-python-4.8.0.74.tar.gz  ?
+   - Cross-compile yolov3-tiny from C-model?
+ 
+ 
+ 
+
+
 ### Wifi client in parallel to LAN host
 Edit /etc/wpa_supplicant to add SSID, e.g. 
 

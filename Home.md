@@ -27,4 +27,41 @@ Modell mit Linux
  - Unzip recovery package
  - Follow extracted Readme to start recovery procedure
 
+## Settings after resh install
+### Network
+
+```
+# cat  /etc/hostapd.conf
+
+interface=wlan1
+bridge=br0
+
+driver=nl80211
+logger_syslog=-1
+logger_syslog_level=2
+logger_stdout=-1
+logger_stdout_level=2
+ctrl_interface=/var/run/hostapd
+ctrl_interface_group=0
+hw_mode=g
+channel=6
+beacon_int=100
+
+wme_enabled=1
+
+ieee80211n=1
+ht_capab=[SHORT-GI-20][SHORT-GI-40][HT40+][HT40-][DSSS_CCK-40]
+
+macaddr_acl=0
+auth_algs=1
+ignore_broadcast_ssid=0
+wpa=2
+wpa_passphrase=12345678
+wpa_key_mgmt=WPA-PSK
+wpa_pairwise=TKIP
+rsn_pairwise=CCMP
+ssid=M5UV2_ae9f
+```
+
+
 

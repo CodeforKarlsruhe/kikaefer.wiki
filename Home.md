@@ -248,6 +248,11 @@ wlan0     Link encap:Ethernet  HWaddr 00:E0:99:D2:DA:76
           collisions:0 txqueuelen:1000 
           RX bytes:2650 (2.5 KiB)  TX bytes:2247 (2.1 KiB)
 
+unitv2# ping cern.ch
+PING cern.ch (188.184.37.219): 56 data bytes
+64 bytes from 188.184.37.219: seq=0 ttl=46 time=25.955 ms
+64 bytes from 188.184.37.219: seq=1 ttl=46 time=23.856 ms
+
 ```
 
 

@@ -132,4 +132,38 @@ iface lo inet loopback
 #
 ```
 
+### ML stuff: models and related
+Directory /home/m5stack/payload
+
+```
+unitv2# ls data 
+classifier_online_features.dat  classifier_online_info.json
+unitv2# ls images 
+0Caocao_1.png   2ZhouYu_1.png   4ZhaoYun_1.png  test.jpg
+1Zhuge_1.png    3Ruozhi_1.png   5JunShi_1.png
+unitv2# ls models 
+angle_op.bin
+angle_op.param
+crnn_lite_op.bin
+crnn_lite_op.param
+dbnet_op.bin
+dbnet_op.param
+mnet.25-opt.bin
+mnet.25-opt.param
+mobilefacenet.bin
+mobilefacenet.param
+mobilenet_ssd_code_detector_ncnn.bin
+mobilenet_ssd_code_detector_ncnn.param
+nanodet_m.bin
+nanodet_m.param
+shufflenet_v2_x0.5-opt.bin
+shufflenet_v2_x0.5-opt.param
+srnet.bin
+srnet.param
+yolo-fastest.bin
+yolo-fastest.param
+unitv2# 
+```
+
+
 

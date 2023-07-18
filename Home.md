@@ -23,4 +23,8 @@ Modell mit Linux
 ## Factory reset
  - Check info at [m5 Docs](https://docs.m5stack.com/en/quick_start/unitv2/update)
  - Download install file from https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/firmware/UnitV2/M5UnitV2RootfsRecoveryPackage-09072021.zip
+ - Follow web instructions to format SD card
+ - Unzip recovery package
+ - Follow extracted Readme to start recovery procedure
+
 

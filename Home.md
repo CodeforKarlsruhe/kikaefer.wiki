@@ -18,3 +18,9 @@ Modell mit Linux
 - [NCNN](https://github.com/Tencent/ncnn/wiki)
   - [Cross Compile](https://github.com/Tencent/ncnn/wiki/how-to-build#build-for-arm-cortex-a-family-with-cross-compiling)
 
+- ![Schematics](https://static-cdn.m5stack.com/resource/docs/products/unit/unitv2_m12/unitv2_m12_sch_01.webp)
+
+## Factory reset
+ - Check info at [m5 Docs](https://docs.m5stack.com/en/quick_start/unitv2/update)
+ - Download install file from https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/firmware/UnitV2/M5UnitV2RootfsRecoveryPackage-09072021.zip
+

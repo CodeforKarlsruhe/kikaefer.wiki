@@ -29,8 +29,11 @@ Modell mit Linux
 
 
 > unitv2# uname -a
+>
 > Linux unitv2 4.9.84 #196 SMP PREEMPT Wed Apr 7 02:40:43 CST 2021 armv7l GNU/Linux
+>
 > unitv2# python --version
+>
 > Python 3.8.6
 
 
@@ -42,7 +45,9 @@ Modell mit Linux
 
 ssh access failes (from Fedora 37) with:
 > [kugel@tux2 nanodet]$ ssh m5stack@10.254.239.1
+>
 > Received disconnect from 10.254.239.1 port 22:2: Too many authentication failures
+>
 > Disconnected from 10.254.239.1 port 22
 
 Solution: 

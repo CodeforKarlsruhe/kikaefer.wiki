@@ -30,6 +30,21 @@ Modell mit Linux
 ## Settings after resh install
 ### Network
 
+ssh access failes (from Fedora 37) with:
+> [kugel@tux2 nanodet]$ ssh m5stack@10.254.239.1
+> Received disconnect from 10.254.239.1 port 22:2: Too many authentication failures
+> Disconnected from 10.254.239.1 port 22
+
+Solution: 
+ - edit /etc/ssh/sshd_config  and set "MaxAuthRetries" to some larger value (defaults to commented out)
+ - Stop sshd
+  > /sbin/start-stop-daemon -n sshd -K
+ - Start sshd
+  > /sbin/start-stop-daemon -S /usr/sbin/sshd
+
+
+
+
 ```
 # ifconfig
 br0       Link encap:Ethernet  HWaddr 00:30:1B:BA:02:DB

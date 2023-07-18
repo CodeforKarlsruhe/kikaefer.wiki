@@ -212,5 +212,50 @@ unitv2#
 
 ```
 
+### Wifi client in parallel to LAN host
+Edit /etc/wpa_supplicant to add SSID, e.g. 
+
+```
+unitv2# cat /etc/wpa_supplicant.conf 
+ctrl_interface=/var/run/wpa_supplicant
+eapol_version=1
+ap_scan=1
+fast_reauth=1
+
+# new
+network={
+    ssid="karlsruhe.freifunk.net"
+    key_mgmt=NONE
+}
+```
+
+stop daemon:
+> start-stop-daemon -n wpa_supplicant -K
+
+restart daemon:
+> wpa_supplicant -B -Dnl80211  -i wlan0 -c /etc/wpa_supplicant.conf
+
+start dhcp client:
+> dhcpcd wlan0
+
+check:
+```
+wlan0     Link encap:Ethernet  HWaddr 00:E0:99:D2:DA:76  
+          inet addr:192.168.4.10  Bcast:192.168.4.255  Mask:255.255.255.0
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:19 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:19 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:2650 (2.5 KiB)  TX bytes:2247 (2.1 KiB)
+
+```
+
+
+
+
+
+
+
+
 
 

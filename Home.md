@@ -27,6 +27,16 @@ Modell mit Linux
  - Unzip recovery package
  - Follow extracted Readme to start recovery procedure
 
+
+> unitv2# uname -a
+> Linux unitv2 4.9.84 #196 SMP PREEMPT Wed Apr 7 02:40:43 CST 2021 armv7l GNU/Linux
+> unitv2# python --version
+> Python 3.8.6
+
+
+
+
+
 ## Settings after resh install
 ### Network
 

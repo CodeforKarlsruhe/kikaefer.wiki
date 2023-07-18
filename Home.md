@@ -41,6 +41,27 @@ Modell mit Linux
 
 
 ## Settings after resh install
+
+### Filesystem
+
+```
+unitv2# mount
+ubi:rootfs on / type ubifs (rw,relatime)
+devtmpfs on /dev type devtmpfs (rw,relatime,size=57344k,nr_inodes=14336,mode=755)
+proc on /proc type proc (rw,relatime)
+devpts on /dev/pts type devpts (rw,relatime,gid=5,mode=620,ptmxmode=666)
+tmpfs on /dev/shm type tmpfs (rw,relatime,mode=777)
+tmpfs on /tmp type tmpfs (rw,relatime)
+tmpfs on /run type tmpfs (rw,nosuid,nodev,relatime,mode=755)
+sysfs on /sys type sysfs (rw,relatime)
+cgroup on /sys/fs/cgroup type tmpfs (rw,relatime,mode=755)
+cgroup on /sys/fs/cgroup/net_cls type cgroup (rw,relatime,net_cls)
+/dev/mmcblk0p1 on /media/sdcard type vfat (rw,relatime,fmask=0000,dmask=0000,allow_utime=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro)
+devpts on /dev/pts type devpts (rw,relatime,mode=600,ptmxmode=000)
+unitv2# 
+```
+
+
 ### Network
 
 ssh access failes (from Fedora 37) with:

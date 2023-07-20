@@ -68,8 +68,11 @@ BogoMIPS:            16.71
 Flags:               half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm
 
 
-
 ```
+Current frequency:
+
+> sudo watch -n 1  cat /sys/devices/system/cpu/cpu*/cpufreq/cpuinfo_cur_freq 
+
 
 ## Factory reset
  - Check info at [m5 Docs](https://docs.m5stack.com/en/quick_start/unitv2/update)

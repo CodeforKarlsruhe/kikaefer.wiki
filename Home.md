@@ -49,6 +49,26 @@ Revision	: 0000
 Serial		: 0000000000000000
 unitv2# 
 
+
+nitv2# lscpu 
+Architecture:        armv7l
+Byte Order:          Little Endian
+CPU(s):              2
+On-line CPU(s) list: 0,1
+Thread(s) per core:  1
+Core(s) per socket:  2
+Socket(s):           1
+Vendor ID:           ARM
+Model:               5
+Model name:          Cortex-A7
+Stepping:            r0p5
+CPU max MHz:         1400.0000
+CPU min MHz:         400.0000
+BogoMIPS:            16.71
+Flags:               half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm
+
+
+
 ```
 
 ## Factory reset

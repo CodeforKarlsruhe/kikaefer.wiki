@@ -22,6 +22,35 @@ Modell mit Linux
 
 - ![Schematics](https://static-cdn.m5stack.com/resource/docs/products/unit/unitv2_m12/unitv2_m12_sch_01.webp)
 
+```
+unitv2# cat /proc/cpuinfo 
+processor	: 0
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 16.71
+Features	: half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+processor	: 1
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 16.71
+Features	: half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+Hardware	: SStar Soc (Flattened Device Tree)
+Revision	: 0000
+Serial		: 0000000000000000
+unitv2# 
+
+```
+
 ## Factory reset
  - Check info at [m5 Docs](https://docs.m5stack.com/en/quick_start/unitv2/update)
  - Download install file from https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/firmware/UnitV2/M5UnitV2RootfsRecoveryPackage-09072021.zip

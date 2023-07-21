@@ -10,6 +10,9 @@ Modell mit Linux
 - Integrierter Webserver läuft über: http://unitv2.py/ bzw http://10.254.239.1
   - https doesn't work!
   - Wireless SSID M5UV_xxxx has key "12345678", alternative to USB lan
+ - SSH
+   - root: 7d219bec161177ba75689e71edc1835422b87be17bf92c3ff527b35052bf7d1f
+   - m5stack: 12345678
 - [Nanodet](https://github.com/RangiLyu/nanodet): ``pip install pillow==9.0.0`` oder 8.0.0.
 - https://pytorch.org/get-started/previous-versions/
 - evtl Alternative: https://github.com/dog-qiuqiu/Yolo-Fastest
